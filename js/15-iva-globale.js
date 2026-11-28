@@ -2,23 +2,15 @@
 // La consegna è nel README, alla voce "15 · L'IVA che cambia".
 
 // # Il programma di partenza: è già scritto. Leggilo e prevedi cosa stampa, prima di aprire la pagina.
-let percentualeIva = 22;
 
-const calcolaPrezzoFinale = (prezzoNetto) => prezzoNetto + (prezzoNetto * percentualeIva) / 100;
-
-console.log(calcolaPrezzoFinale(100));
-
-// ...cento righe dopo, qualcuno prepara i prezzi dei libri, che hanno l'IVA più bassa
-percentualeIva = 4;
-
-console.log(calcolaPrezzoFinale(100));
+const calcolaPrezzoFinale = (prezzoNetto, percentualeIva) => prezzoNetto + (prezzoNetto * percentualeIva) / 100;
 
 /*
   LE QUATTRO DOMANDE (per la nuova versione della funzione)
-  Come si chiama?
-  Di quali dati ha bisogno?
-  Deve restituire qualcosa?
-  Di che tipo?
+  Come si chiama? calcolaPrezzoFinale
+  Di quali dati ha bisogno? prezzoNetto, percentualeIva
+  Deve restituire qualcosa? si 
+  Di che tipo? Numero
 
   STEPS
   1 -
@@ -30,3 +22,8 @@ console.log(calcolaPrezzoFinale(100));
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(calcolaPrezzoFinale(100, 22));
+console.log(calcolaPrezzoFinale(100, 4));
+console.log(calcolaPrezzoFinale(50, 10));
+console.log(calcolaPrezzoFinale(80, 0));
+console.log(calcolaPrezzoFinale(100));
